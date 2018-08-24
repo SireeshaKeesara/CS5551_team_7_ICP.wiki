@@ -13,9 +13,14 @@ Node.js is a tool that can run JavaScript applications on both server side and c
 ## **Ionic**
 ***
 Ionic is a mobile app development framework that helps in building mobile apps using web technologies HTML, CSS and JavaScript.
-
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/ionic.PNG)
+
+## **GitShell** 
+***
+GitShell is a Command line in GitHub which used to apply changes for repositories.
+
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/gitshell.PNG)
+
 ## **GitHub Desktop**
 ***
 Desktop version of GitHub is used to create repositories on local machines and by using fetch, comment, push and pull commands we will be able to reflect the changes made to the repositories in local machine to the GitHub Inc.
