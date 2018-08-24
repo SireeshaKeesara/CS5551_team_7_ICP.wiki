@@ -25,10 +25,16 @@ Creatly is a flowchart software that helps in designing UML diagrams with a real
 
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/creatly.PNG)
 
-## **Brackets**## 
+## **Brackets**
 ***
+Brackets is a source code editor for development in JavaScript, CSS and HTML.
 
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/brackets.PNG)
+
+## **Zenhub**
+***
+Zenhub is
+
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/Zenhub.PNG)
 
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/Android%20Studio.PNG)
