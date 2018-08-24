@@ -9,6 +9,11 @@ WebStorm is the smartest IDE which provides coding assistance to JavaScript, Ang
 Node.js is a tool that can run JavaScript applications on both server side and client side.
 
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/node%26npm.PNG)
+
+## **Ionic**
+***
+Ionic is a mobile app development framework that helps in building mobile apps using web technologies HTML, CSS and JavaScript.
+
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/ionic.PNG)
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/gitshell.PNG)
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/githubdesk.PNG)
