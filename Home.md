@@ -31,10 +31,14 @@ Brackets is a source code editor for development in JavaScript, CSS and HTML.
 
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/brackets.PNG)
 
-## **Zenhub**
+## **ZenHub**
 ***
-Zenhub is
+ZenHub is the project management solution within GitHub.API which provide assistance to migrate data, integrate with other tools and automate workflows etc.
 
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/Zenhub.PNG)
+
+## **Android Studio **
+***
+Android Studio is the official IDE for Google's Android OS and designed for Android Development.-
 
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/Android%20Studio.PNG)
