@@ -18,7 +18,16 @@ Ionic is a mobile app development framework that helps in building mobile apps u
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/gitshell.PNG)
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/githubdesk.PNG)
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/github.PNG)
+
+## **Creatly**
+***
+Creatly is a flowchart software that helps in designing UML diagrams with a real-time collaboration.
+
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/creatly.PNG)
+
+## **Brackets**## 
+***
+
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/brackets.PNG)
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/Zenhub.PNG)
 
