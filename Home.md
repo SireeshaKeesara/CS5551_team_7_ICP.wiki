@@ -1,4 +1,4 @@
-![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/github.PNG)![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/Zenhub.PNG)
+![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/Android%20Studio.PNG)![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/github.PNG)![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/Zenhub.PNG)
 
 Welcome to the CS5551_team_7_ICP wiki!
 
