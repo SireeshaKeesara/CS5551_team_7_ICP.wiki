@@ -16,6 +16,10 @@ Ionic is a mobile app development framework that helps in building mobile apps u
 
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/ionic.PNG)
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/gitshell.PNG)
+## **GitHub Desktop**
+***
+Desktop version of GitHub is used to create repositories on local machines and by using fetch, comment, push and pull commands we will be able to reflect the changes made to the repositories in local machine to the GitHub Inc.
+
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/githubdesk.PNG)
 
 ## **GitHub Inc**
