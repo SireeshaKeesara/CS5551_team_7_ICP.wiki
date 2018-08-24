@@ -37,7 +37,7 @@ ZenHub is the project management solution within GitHub.API which provide assist
 
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/Zenhub.PNG)
 
-## **Android Studio **
+## **Android Studio**
 ***
 Android Studio is the official IDE for Google's Android OS and designed for Android Development.-
 
