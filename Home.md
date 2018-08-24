@@ -17,6 +17,11 @@ Ionic is a mobile app development framework that helps in building mobile apps u
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/ionic.PNG)
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/gitshell.PNG)
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/githubdesk.PNG)
+
+## **GitHub Inc**
+***
+GitHub Inc is a wed based hosting service for software projects. It provides Source Code Management functionality, bug tracking, feature requests, task management and wikis for every project.
+
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/github.PNG)
 
 ## **Creatly**
