@@ -37,3 +37,4 @@ After Selecting a language to translate user clicks on Button entry which onclic
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/Screenshot_2018-09-14-00-26-40-254_tutorial.cs5551.com.translateapp.png)
 
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/Screenshot_2018-09-14-00-26-56-969_tutorial.cs5551.com.translateapp.png)
+
