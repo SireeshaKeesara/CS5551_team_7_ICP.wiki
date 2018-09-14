@@ -38,3 +38,21 @@ After Selecting a language to translate user clicks on Button entry which onclic
 
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/Screenshot_2018-09-14-00-26-56-969_tutorial.cs5551.com.translateapp.png)
 
+
+Q1 -Differences between Linear, Framed, Relative & Constrained layouts
+
+**Frame Layout**: This is designed to block out an area on the screen to display a single item.
+**Linear Layout:** A layout that arranges its children in a single column or a single row.
+**Relative Layout:** This layout is a view group that displays child views in relative positions.
+**Table Layout:** A layout that arranges its children into rows and columns.
+
+Q2- Implicit and Explicit Intent
+
+**Implicit Intents** are used when you have an idea of what you want to do, but you do not know which component should be launched. Or if you want to give the user an option to choose between a list of components to use. If these Intents are send to the Android system it searches for all components which are registered for the specific action and the data type. If only one component is found, Android starts the component directly.
+**Explicit Intents** are used to call a specific component. It tells the Android OS to Start the second activity immediately after completing the current activity.
+
+Q3- Do the android apps have main()
+
+In case of Android, the Dalvik Virtual Machine is designed to find a class which is a subclass of Activity and which is set as a LAUNCHER to start the execution of the application from its onCreate() method, so there is no need of a main() method.
+
+
