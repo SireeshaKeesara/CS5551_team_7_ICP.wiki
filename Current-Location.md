@@ -1,4 +1,4 @@
-## ** Code to display the Current Location**
+##  Code to display the Current Location
 To develop a code for android app to display current location using Android Studio. Below is Manifest code to include the access permission to the location using the below code.
 
 ![](https://github.com/SireeshaKeesara/CS5551_team_7_ICP/blob/master/ICP5/documentation/androidmanifestXML.PNG)
